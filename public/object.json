@@ -1,0 +1,7 @@
+ [
+  { "name": "Virat Kohli", "runs": 12000, "role": "Batsman" },
+  { "name": "Rohit Sharma", "runs": 9000, "role": "Batsman" },
+  { "name": "Jasprit Bumrah", "runs": 250, "role": "Bowler" },
+  { "name": "MS Dhoni", "runs": 10773, "role": "Batsman" },
+  { "name": "Ravindra Jadeja", "runs": 2500, "role": "Allrounder" }
+]
